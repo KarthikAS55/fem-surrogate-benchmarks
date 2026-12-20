@@ -1,0 +1,5 @@
+[project]
+name = "fem-surrogate-benchmarks"
+version = "0.1.0"
+description = "ML surrogates for FEM: stress concentration and beyond"
+requires-python = ">=3.10"
